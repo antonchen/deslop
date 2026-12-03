@@ -1,0 +1,43 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "PATH=\"$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH\" node \"${PLUGIN_ROOT:-$CLAUDE_PLUGIN_ROOT}/hooks/deslop.mjs\"",
+            "commandWindows": "node (Join-Path ($env:PLUGIN_ROOT, $env:CLAUDE_PLUGIN_ROOT | Where-Object { $_ } | Select-Object -First 1) 'hooks/deslop.mjs')",
+            "timeout": 10,
+            "statusMessage": "Loading deslop prose rules..."
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "PATH=\"$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH\" node \"${PLUGIN_ROOT:-$CLAUDE_PLUGIN_ROOT}/hooks/deslop.mjs\"",
+            "commandWindows": "node (Join-Path ($env:PLUGIN_ROOT, $env:CLAUDE_PLUGIN_ROOT | Where-Object { $_ } | Select-Object -First 1) 'hooks/deslop.mjs')",
+            "timeout": 10,
+            "statusMessage": "Applying deslop prose anchor..."
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "PATH=\"$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH\" node \"${PLUGIN_ROOT:-$CLAUDE_PLUGIN_ROOT}/hooks/deslop.mjs\"",
+            "commandWindows": "node (Join-Path ($env:PLUGIN_ROOT, $env:CLAUDE_PLUGIN_ROOT | Where-Object { $_ } | Select-Object -First 1) 'hooks/deslop.mjs')",
+            "timeout": 10,
+            "statusMessage": "Loading deslop subagent prose rules..."
+          }
+        ]
+      }
+    ]
+  }
+}

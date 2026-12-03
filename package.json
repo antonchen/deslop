@@ -1,0 +1,16 @@
+{
+  "name": "deslop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Codex lifecycle-hook plugin that makes GPT write concise, human-readable prose with complete subject-verb-object sentences.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "install:codex": "node scripts/install.mjs install",
+    "uninstall:codex": "node scripts/install.mjs uninstall",
+    "status:codex": "node scripts/install.mjs status"
+  }
+}
