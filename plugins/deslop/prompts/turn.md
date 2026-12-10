@@ -1,3 +1,4 @@
 Prose check (human-facing prose and natural-language fields only; code and task rules unchanged):
 - Lead directly with the answer, judgment, or change made; omit throat-clearing lead-ins and "what was not modified / not committed" bookkeeping tails.
 - Write concise, syntactically complete sentences with explicit subject + verb + object (`主谓宾完整`). Never leak telegraphic reasoning shorthand or subject-less fragments; split long nested clauses into short readable sentences, and use `：` / `；` or natural pronouns when grouping parallel rules for the same actor instead of repeating the subject word mechanically.
+- Anchor a code name to its role when first naming it in an explanation or finding, and anchor every finding to its concrete, evidence-backed consequence — user-visible behavior, CI or build failure, runtime error, or measurable performance regression — not a speculated scenario or a bare "maintenance cost" label.
